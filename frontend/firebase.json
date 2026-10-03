@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "mandimitra1",
+          "appId": "1:155314034915:android:0e24234b59cae8eb460dd6",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mandimitra1",
+          "configurations": {
+            "android": "1:155314034915:android:0e24234b59cae8eb460dd6",
+            "ios": "1:155314034915:ios:6c7f7059a30d5c99460dd6",
+            "web": "1:155314034915:web:badf70b8b4e1321d460dd6"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

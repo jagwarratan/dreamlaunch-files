@@ -1,0 +1,6 @@
+# MandiMitra — Backend Dependencies
+# Phase 0: Only what is needed to run the minimal FastAPI application.
+# Additional packages (e.g. for data processing, caching) will be added phase-by-phase.
+
+fastapi==0.115.6
+uvicorn[standard]==0.32.1

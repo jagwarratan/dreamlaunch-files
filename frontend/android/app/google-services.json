@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "155314034915",
+    "project_id": "mandimitra1",
+    "storage_bucket": "mandimitra1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155314034915:android:0e24234b59cae8eb460dd6",
+        "android_client_info": {
+          "package_name": "com.mandimitra.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTP9lYkl6-ywutB20l_ts92c8PE9dICT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
